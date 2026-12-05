@@ -131,7 +131,7 @@ em { font-style: italic; }
 .ln.btn.on, .choices.ln.on .btn { pointer-events: auto; }
 
 /* split words (question) */
-.split .w { display: inline-block; opacity: 0; transform: translate3d(0, .35em, 0); filter: blur(6px); transition: opacity 1.6s var(--ease-io), transform 2s var(--ease), filter 1.6s var(--ease-io); transition-delay: calc(var(--i) * .17s); }
+.split .w { display: inline-block; opacity: 0; transform: translate3d(0, .35em, 0); filter: blur(6px); transition: opacity 1.8s var(--ease-io), transform 2.2s var(--ease), filter 1.8s var(--ease-io); transition-delay: calc(var(--i) * .24s); }
 .split.ln { opacity: 1; filter: none; transform: none; }
 .split.on .w { opacity: 1; transform: none; filter: blur(0); }
 
@@ -181,7 +181,7 @@ em { font-style: italic; }
 .card__eyebrow i:last-child { transform: scaleX(-1); }
 .t-card { font-family: var(--serif); font-weight: 300; font-size: clamp(1.18rem, 5.2vw, 1.5rem); line-height: 1.5; color: var(--ink); text-wrap: pretty; }
 .t-card + .t-card { margin-top: 1.1rem; }
-.t-card--first { margin-top: 1.4rem; font-size: clamp(1.4rem, 6.2vw, 1.8rem); line-height: 1.3; }
+.t-card--first { margin-top: 1.3rem; font-size: clamp(1.22rem, 5.3vw, 1.56rem); line-height: 1.42; }
 .t-card--first .gold { font-weight: 400; }
 .card__seal {
   display: grid; place-items: center; width: 46px; height: 46px; margin: 1.6rem auto 0; border-radius: 50%;
@@ -191,7 +191,7 @@ em { font-style: italic; }
 }
 
 /* question */
-.t-ask { position: relative; z-index: 1; font-family: var(--serif); font-weight: 300; font-size: clamp(1.75rem, 8.2vw, 2.7rem); line-height: 1.24; color: var(--ink); text-wrap: balance; }
+.t-ask { position: relative; z-index: 1; font-family: var(--serif); font-weight: 300; font-size: clamp(1.5rem, 6.8vw, 2.35rem); line-height: 1.26; color: var(--ink); text-wrap: balance; }
 .t-script { position: relative; z-index: 1; margin-top: 1.3rem; font-family: var(--script); font-size: clamp(2rem, 9.6vw, 2.8rem); line-height: 1.1; color: var(--gold); }
 .t-soft { position: relative; z-index: 1; margin-top: 1.2rem; font-family: var(--serif); font-style: italic; font-weight: 300; font-size: clamp(1.2rem, 5.4vw, 1.5rem); color: var(--ink-2); }
 .sign { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; margin-top: 1.6rem; line-height: 1.2; }
